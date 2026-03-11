@@ -1,0 +1,38 @@
+/* 
+  Localizable.strings
+  PicsLibrary
+
+  Created by Анна Швайко on 3.03.26.
+  
+*/
+
+"Create password" = "パスワードを作成";
+"Enter password" = "パスワードを入力";
+"Repeat password" = "パスワードを再入力";
+"Save" = "保存";
+"Error" = "エラー";
+"OK" = "OK";
+"Enter PIN:" = "PINを入力してください:";
+"Confirm PIN:" = "PINを確認してください:";
+"PINs don't match" = "PINが一致しません";
+
+"Password" = "パスワード";
+"Enter" = "ログイン";
+"Please enter your password" = "パスワードを入力してください";
+"No password set" = "パスワードが設定されていません";
+"Incorrect password" = "パスワードが正しくありません";
+
+"My Pictures" = "マイ写真";
+
+"Add photo" = "写真を追加";
+"← Back" = "← 戻る";
+"Enter description..." = "説明を入力...";
+"Delete image" = "写真を削除";
+"Are you sure you want to delete this photo?" = "この写真を削除してもよろしいですか？";
+"Cancel" = "キャンセル";
+"Delete" = "削除";
+"Camera" = "カメラ";
+"Photo Library" = "フォトライブラリ";
+"Camera is not available" = "カメラが利用できません";
+
+"Enter description" = "説明を入力";

@@ -1,0 +1,38 @@
+/* 
+  Localizable.strings
+  PicsLibrary
+
+  Created by Анна Швайко on 3.03.26.
+  
+*/
+
+"Create password" = "Créer mot de passe";
+"Enter password" = "Entrer mot de passe";
+"Repeat password" = "Répéter mot de passe";
+"Save" = "Enregistrer";
+"Error" = "Erreur";
+"OK" = "OK";
+"Enter PIN:" = "Entrez le code PIN:";
+"Confirm PIN:" = "Confirmez le code PIN:";
+"PINs don't match" = "Les codes PIN ne correspondent pas";
+
+"Password" = "Mot de passe";
+"Enter" = "Entrer";
+"Please enter your password" = "Veuillez entrer votre mot de passe";
+"No password set" = "Aucun mot de passe défini";
+"Incorrect password" = "Mot de passe incorrect";
+
+"My Pictures" = "Mes photos";
+
+"Add photo" = "Ajouter photo";
+"← Back" = "← Retour";
+"Enter description..." = "Entrez description...";
+"Delete image" = "Supprimer photo";
+"Are you sure you want to delete this photo?" = "Êtes-vous sûr de vouloir supprimer cette photo?";
+"Cancel" = "Annuler";
+"Delete" = "Supprimer";
+"Camera" = "Appareil photo";
+"Photo Library" = "Bibliothèque";
+"Camera is not available" = "Appareil photo non disponible";
+
+"Enter description" = "Entrez description";
